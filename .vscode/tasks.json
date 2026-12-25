@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "javac & java",
+      "type": "shell",
+      // "command": "javac \"${fileBasename}\" && java \"${fileBasenameNoExtension}\"",
+      "command": "javac -d out -sourcepath src \"${file}\" && java -cp out \"$(echo '${relativeFile}' | sed 's|^src/||; s|\\.java$||; s|/|.|g')\"",
+      // "options": { "cwd": "${fileDirname}" },
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "focus": true, "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}
