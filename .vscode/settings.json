@@ -81,10 +81,11 @@
     "editor.detectIndentation": false
   },
   "java.checkstyle.configuration": "./.vscode/google_checks.xml",
-  "java.checkstyle.version": "13.2.0"
+  "java.checkstyle.version": "13.2.0",
   // "java.trace.server": "messages",
   // Google Java Format setting
   // "java.format.settings.google.version": "latest",
   // "java.format.settings.google.mode": "jar-file",
   // "java.format.settings.google.extra": "--aosp",
+  "java.inlayHints.parameterNames.enabled": "none"
 }
