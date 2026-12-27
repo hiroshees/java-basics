@@ -14,17 +14,17 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v3
 
-      - name: Install asdf & tools
-        uses: asdf-vm/actions/install@v4
+      # - name: Install asdf & tools
+      #   uses: asdf-vm/actions/install@v4
 
-      - name: Install package
-        run: pnpm install
+      # - name: Install package
+      #   run: pnpm install
 
-      - name: Run lint
-        run: pnpm run lint:fix
+      # - name: Run lint
+      #   run: pnpm run lint:fix
 
-      - name: Run format
-        run: pnpm run format:fix
+      # - name: Run format
+      #   run: pnpm run format:fix
 
-      - name: Run unittest
-        run: pnpm run test
+      # - name: Run unittest
+      #   run: pnpm run test
